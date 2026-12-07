@@ -1,0 +1,33 @@
+{
+  "success": "true",
+  "result": {
+    "resource_id": "-"
+  },
+  "records": [
+    {
+      "curr_load": "3477.7",
+      "curr_util_rate": "82"
+    },
+    {
+      "fore_maxi_sply_capacity": "4173.4",
+      "fore_peak_dema_load": "3480.0",
+      "fore_peak_resv_capacity": "693.4",
+      "fore_peak_resv_rate": "19.93",
+      "fore_peak_resv_indicator": "G",
+      "fore_peak_hour_range": "13:00-16:00",
+      "publish_time": "115.12.07(一)15:00"
+    },
+    {
+      "yday_date": "115.12.06",
+      "yday_maxi_sply_capacity": "3596.2",
+      "yday_peak_dema_load": "2993.5",
+      "yday_peak_resv_capacity": "602.7",
+      "yday_peak_resv_rate": "20.14",
+      "yday_peak_resv_indicator": "G"
+    },
+    {
+      "real_hr_maxi_sply_capacity": "4226.8",
+      "real_hr_peak_time": "2026.12.07 01:34"
+    }
+  ]
+}
